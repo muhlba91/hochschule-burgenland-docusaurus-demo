@@ -11,3 +11,4 @@ MD026:
 MD033:
   allowed_elements: [br, details, summary, Highlight] # Highlight is a Docusaurus MDX component
 MD046: false # the MDX feature demo shows indented code blocks on purpose
+MD057: false # relative links to generated Docusaurus routes are not files
